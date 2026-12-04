@@ -1,0 +1,33 @@
+{
+  "name": "frontend-client",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Cliente Web SPA en React 19 + Material UI + Bootstrap Grid para CostoVidaCL",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@fontsource/roboto": "^5.1.1",
+    "@mui/material": "^6.4.3",
+    "@mui/x-date-pickers": "^7.26.0",
+    "@phosphor-icons/react": "^2.1.7",
+    "axios": "^1.7.9",
+    "bootstrap": "^5.3.3",
+    "dayjs": "^1.11.13",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}
